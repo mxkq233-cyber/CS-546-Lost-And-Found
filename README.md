@@ -6,11 +6,11 @@ A full-stack campus lost-and-found web application built with Node.js, Express, 
 
 | Browse posts | Search & filters |
 |---|---|
-| ![Browse lost and found posts](docs/screenshots/browse.jpg) | ![Keyword search with filters](docs/screenshots/search-filters.jpg) |
+| ![Browse lost and found posts](docs/screenshots/browse.svg) | ![Keyword search with filters](docs/screenshots/search-filters.svg) |
 
 | Nearby feed (map + radius search) | Best-match results |
 |---|---|
-| ![Proximity and radius search on the map](docs/screenshots/nearby-feed.jpg) | ![Matching results ranked by relevance](docs/screenshots/matching.jpg) |
+| ![Proximity and radius search on the map](docs/screenshots/nearby-feed.svg) | ![Matching results ranked by relevance](docs/screenshots/matching.svg) |
 
 ## Team & My Contributions
 
