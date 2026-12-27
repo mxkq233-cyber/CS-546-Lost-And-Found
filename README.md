@@ -1,8 +1,27 @@
-# Lost and Found Website
+# WhereDis — Campus Lost & Found
 
-## Description
+A full-stack campus lost-and-found web application built with Node.js, Express, Handlebars, and MongoDB for CS 546 Web Programming I at Stevens Institute of Technology. Students post lost or found items, search and filter nearby posts on an interactive map, get ranked potential matches, and coordinate returns through comments and claims.
 
-This is a website that allows users to post items that they have lost (or lost items that they have found), in hopes of reuniting the item with its proper owner.
+## Screenshots
+
+| Browse posts | Search & filters |
+|---|---|
+| ![Browse lost and found posts](docs/screenshots/browse.svg) | ![Keyword search with filters](docs/screenshots/search-filters.svg) |
+
+| Nearby feed (map + radius search) | Best-match results |
+|---|---|
+| ![Proximity and radius search on the map](docs/screenshots/nearby-feed.svg) | ![Matching results ranked by relevance](docs/screenshots/matching.svg) |
+
+## Team & My Contributions
+
+WhereDis was built by a five-person team. This repository is Jiahao Liu's fork of the team project.
+
+**Jiahao Liu's contributions:**
+- **Proximity & Radius Search** — map pin selection with radius-based filtering of nearby items
+- **Unified Nearby Feed** — nearby items feed sorted by distance from a selected location
+- **Search & Filter Integration** — keyword search combined with category, tag, location, and date-range filters, including the search UI and date filtering fixes
+- **Lost and Found Matching Algorithm** — relevance ranking that scores potential matches between lost and found items
+- **Shared validation helper** — common input validation reused by the search and matching features
 
 ## Features
 
